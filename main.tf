@@ -2,7 +2,7 @@
 resource "aws_vpc" "vpc1"{
     cidr_block = "10.0.0.0/23"
     tags={
-        name=vpc1
+        name= "vpc1"
     }
 }
 
