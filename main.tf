@@ -14,7 +14,7 @@ resource "aws-subnet" "sub1"{
 }
 
 # create private subnet
-resource "aws-subnet" "sub1"{
+resource "aws-subnet" "sub2"{
     cidr_block="10.0.1.0/24"
     vpc_id=aws_vpc.vpc1.id
 }
